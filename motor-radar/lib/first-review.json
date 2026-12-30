@@ -1,0 +1,266 @@
+{
+  "base": 0,
+  "sources": [
+    "小米集团",
+    "麦格米特",
+    "臻驱科技",
+    "它石智航",
+    "智元机器人",
+    "正弦电气",
+    "士兰微",
+    "峰岹科技",
+    "奥海科技",
+    "泉峰科技"
+  ],
+  "closed": [],
+  "note": "仅收录能核实投递入口与校招对象的岗位。部分企业按本届校招简章与在招职位交叉核对。",
+  "verified": [
+    {
+      "id": "xiaomi-7646710313274411270",
+      "company": "小米集团",
+      "title": "电机控制器算法工程师（整车）",
+      "cities": [
+        "上海"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "FOC",
+        "SVPWM",
+        "Simulink",
+        "C/C++"
+      ],
+      "scope": [
+        "PMSM",
+        "FOC",
+        "控制策略"
+      ],
+      "work": "为整车开发 PMSM 和 BLDC 驱动算法，建模验证后移植到 MCU，并研究电机参数辨识与自适应控制。",
+      "requirements": "电机控制、电气、自动化等相关专业。深入理解 FOC，掌握 SVPWM、PID、PLL 和无传感器控制，能用 MATLAB/Simulink 独立建模，有较丰富的 C/C++ 嵌入式开发经验。",
+      "reason": "从 PMSM 矢量控制仿真到 MCU 移植，覆盖整车电驱算法的完整开发过程。",
+      "url": "https://xiaomi.jobs.f.mioffice.cn/toptalent/position/7646710313274411270/detail",
+      "proof": "顶尖应届生项目包含 2027 届。官网整车岗为正式校招，详情页显示「投递」。",
+      "cohortUrl": "https://hr.xiaomi.com/website/top-talent.html"
+    },
+    {
+      "id": "megmeet-6b290a10db8e9176674bc4e7",
+      "company": "麦格米特",
+      "title": "电机控制算法工程师",
+      "cities": [
+        "深圳",
+        "长沙"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "FOC",
+        "无感控制",
+        "弱磁调速",
+        "Simulink"
+      ],
+      "scope": [
+        "PMSM",
+        "FOC",
+        "控制策略"
+      ],
+      "work": "开发和迭代电机 FOC 算法，提升无位置传感器控制的稳定性与动态响应，并参与硬件联调、标定和性能验证。",
+      "requirements": "电气、自动化、控制、电力电子等相关专业。掌握永磁同步或异步机矢量控制，了解观测器、弱磁调速和双环整定。会用 MATLAB/Simulink 和 C/C++，了解 DSP 或 ARM。",
+      "reason": "主攻无感 FOC 和电流、速度环整定，兼顾弱磁调速与硬件联调。",
+      "url": "https://wecruit.hotjob.cn/SU6282075e0dcad413c09efe26/pb/posDetail.html?postId=6b290a10db8e9176674bc4e7&postType=campus",
+      "proof": "岗位标题注明 2027 届，官方校招系统显示可投递并开放投递按钮。",
+      "published": "2026-08-26"
+    },
+    {
+      "id": "leadrive-7680761422620002603",
+      "company": "臻驱科技",
+      "title": "应用软件助理/研发工程师",
+      "cities": [
+        "上海"
+      ],
+      "degree": "本科及以上",
+      "cohort": 2027,
+      "tags": [
+        "ASW",
+        "控制策略",
+        "MBD",
+        "HIL",
+        "Stateflow"
+      ],
+      "scope": [
+        "ASW",
+        "控制策略"
+      ],
+      "work": "基于模型开发电机控制算法、控制策略和故障保护模块，进行台架标定、HIL 回归与量产问题分析。",
+      "requirements": "电气、电机、自动化、控制、车辆工程等相关专业。熟悉基于模型的开发，能用 Simulink 和 Stateflow 开发功能、检查建模规范并完成静态代码测试。",
+      "reason": "直接开发电机控制与故障保护模块，适合想做电驱 ASW 和台架标定的同学。",
+      "url": "https://leadrive.jobs.feishu.cn/711705/position/7680761422620002603/detail",
+      "proof": "2027 届校招简章列出应用软件研发岗。上海职位为正式校招，详情页显示「投递」。",
+      "cohortUrl": "https://job.hust.edu.cn/zpinfo1/2433807.htm"
+    },
+    {
+      "id": "tars-7668220094622861614",
+      "company": "它石智航",
+      "title": "灵巧手电机控制算法工程师",
+      "cities": [
+        "上海"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "FOC",
+        "力矩控制",
+        "PID",
+        "C/C++"
+      ],
+      "scope": [
+        "PMSM",
+        "FOC",
+        "控制策略"
+      ],
+      "work": "开发灵巧手执行器的 FOC 和电流、速度、位置三环算法，调试驱动器及力矩控制，排查精细操作时的抖动和跟随误差。",
+      "requirements": "自动化、电气、控制、机电或机器人等相关专业。理解 BLDC/PMSM、FOC、PID、编码器和电流采样，具有 C/C++ 或嵌入式能力，有闭环控制或实机调试经历优先。",
+      "reason": "把 FOC 和三环控制用于灵巧手，重点解决低速抖动与力控稳定性问题。",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343/position/7668220094622861614/detail",
+      "proof": "岗位要求明确为 2027 届硕士及以上，官方正式职位页显示「投递」。"
+    },
+    {
+      "id": "silan-342",
+      "company": "士兰微",
+      "title": "电机算法工程师",
+      "cities": [
+        "杭州"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "FOC",
+        "SVPWM",
+        "弱磁控制",
+        "DSP"
+      ],
+      "scope": [
+        "PMSM",
+        "FOC",
+        "控制策略"
+      ],
+      "work": "开发及移植永磁同步与异步电机控制算法，研究弱磁、无感观测和转矩脉动抑制，并完成实机标定与量产性能优化。",
+      "requirements": "电力电子、电机等相关专业。熟悉 MATLAB 或 PSIM 仿真、单片机和 DSP，掌握嵌入式 C。官网还要求独立开发、调试与量产项目经历。",
+      "reason": "侧重 FOC、弱磁和转矩优化，适合有实机调试与量产项目经历的同学。",
+      "url": "https://www.silan.com.cn/index.php/about/joindetails/342.html",
+      "proof": "官网 2027 届校招列表仍列有本岗位，详情页提供在线投递表单。",
+      "published": "2026-07-27"
+    },
+    {
+      "id": "sinee-6a94f6cd829af219b7d23268",
+      "company": "正弦电气",
+      "title": "电机算法工程师",
+      "cities": [
+        "深圳",
+        "武汉"
+      ],
+      "degree": "硕士",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "控制策略",
+        "异步电机",
+        "电机标定"
+      ],
+      "scope": [
+        "PMSM",
+        "控制策略"
+      ],
+      "work": "研发永磁同步与交流异步电机的控制策略和控制算法，设计软件与标定方案，调试产品并验证控制器性能。",
+      "requirements": "2027 届控制工程、自动化、电气等相关专业硕士，硕士期间的研究方向必须是电机控制。官网没有把 FOC 单列为硬性要求。",
+      "reason": "岗位要求硕士阶段研究电机控制，工作贯穿策略设计、算法软件实现与标定。",
+      "url": "https://wecruit.hotjob.cn/SU658a367d1c240e6503ec1691/pb/posDetail.html?postId=6a94f6cd829af219b7d23268&postType=campus",
+      "proof": "官网明确面向 2027 届硕士，详情页显示「立即投递」，官方系统可投。最近更新于 2026-08-04。"
+    },
+    {
+      "id": "agibot-7683729123412330762",
+      "company": "智元机器人",
+      "title": "电机驱动算法工程师（临界点）",
+      "cities": [
+        "深圳",
+        "上海"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "FOC",
+        "阻抗控制",
+        "三环控制",
+        "Simulink",
+        "EtherCAT"
+      ],
+      "scope": [
+        "FOC",
+        "控制策略"
+      ],
+      "work": "为临界点子公司开发机器人关节驱动算法，涵盖 FOC、力控、阻抗控制和电机参数建模，并支持固件性能优化。",
+      "requirements": "自动化、控制、电气等相关专业。掌握电流、速度和位置环调参，熟悉 EtherCAT 与 CAN FD，能用 MATLAB、Simulink 和 Python 进行算法验证。",
+      "reason": "关节驱动是核心职责，三环调参与阻抗控制直接用于精度、响应和效率优化。",
+      "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position/7683729123412330762/detail",
+      "proof": "智元官网 2027 届校招通道，正式校招职位 A02680 显示「投递」。届别依据来自校招批次。",
+      "cohortUrl": "https://www.agibot.com.cn/news/company/post-246"
+    },
+    {
+      "id": "tars-7668224499520096531",
+      "company": "它石智航",
+      "title": "机器人电机控制工程师",
+      "cities": [
+        "上海"
+      ],
+      "degree": "硕士及以上",
+      "cohort": 2027,
+      "tags": [
+        "FOC",
+        "SVPWM",
+        "PID",
+        "三环控制",
+        "电流采样"
+      ],
+      "scope": [
+        "FOC",
+        "控制策略"
+      ],
+      "work": "开发关节电机的三环、力矩控制及保护策略，调试驱动器并标定传感器，验证整机运动时的控制表现。",
+      "requirements": "自动化、电气、控制、机电、机器人等相关专业。理解 FOC、PID、SVPWM、编码器和电流采样，具备 C/C++ 或嵌入式能力。BLDC/PMSM、驱动器调试经历加分。",
+      "reason": "适合关注伺服环路整定与保护策略的同学，可参与关节模组的整机验证。",
+      "url": "https://tarsrobot.jobs.feishu.cn/021343/position/7668224499520096531/detail",
+      "proof": "岗位明示 2027 届硕士及以上，官方正式职位详情页显示「投递」。"
+    },
+    {
+      "id": "agibot-7695757798370265354",
+      "company": "智元机器人",
+      "title": "驱控算法工程师",
+      "cities": [
+        "上海"
+      ],
+      "degree": "本科及以上",
+      "cohort": 2027,
+      "tags": [
+        "PMSM",
+        "FOC",
+        "SVPWM",
+        "力矩控制",
+        "参数辨识"
+      ],
+      "scope": [
+        "PMSM",
+        "FOC",
+        "控制策略"
+      ],
+      "work": "开发关节 PMSM/BLDC 电机控制算法和驱动器软件，包含 FOC、三环、参数辨识、标定、力控与保护策略，同时要做 MCU 外设驱动开发。",
+      "requirements": "面向在读硕士或优秀本科高年级学生。需有电机、电力电子或 PID 基础，掌握 C/C++、STM32 或 DSP，能用 MATLAB/Simulink 或 Python 仿真，能使用示波器等调试工具。",
+      "reason": "岗位兼有底层驱动和控制算法，明确负责 PMSM 矢量控制、采样重构与整定。",
+      "url": "https://agirobot.jobs.feishu.cn/campusrecruitment/position/7695757798370265354/detail",
+      "proof": "智元官网 2027 届校招通道，正式校招职位 A112213 显示「投递」。届别依据来自校招批次。",
+      "cohortUrl": "https://www.agibot.com.cn/news/company/post-246"
+    }
+  ]
+}

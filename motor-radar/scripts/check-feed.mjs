@@ -1,0 +1,32 @@
+import assert from "node:assert/strict";
+import {readFileSync} from "node:fs";
+import {available, empty, merge} from "../lib/feed.ts";
+const data=JSON.parse(readFileSync("lib/first-review.json","utf8"));
+const first=merge(empty,data,"2026-12-30 09:00");
+const ids=first.items.map(job=>job.id);
+const rerun=merge(first,{...data,base:1,verified:ids},"2026-12-30 11:12");
+assert.deepEqual(rerun.runs[0].added,ids);
+assert.equal(rerun.runs.length,1);
+const day2=merge(rerun,{...data,base:2,verified:ids.slice(1)},"2026-12-31 09:00");
+assert.deepEqual(day2.runs[0].added,[]);
+assert.deepEqual(day2.runs[0].changes,[]);
+assert.equal(day2.items.at(-1).status,"unknown");
+const a=data.verified[0];
+const alt={...a,id:"another-id",url:a.url+"?utm_source=home",reason:"同个岗位换链接，不重复推送"};
+const day3=merge(day2,{...data,base:3,verified:[alt,ids[1]]},"2027-01-01 09:00");
+assert.equal(day3.items.length,ids.length);
+assert.equal(day3.items[0].id,a.id);
+assert.equal(day3.runs[0].added.length+day3.runs[0].changes.length,0);
+const diff={...a,change:"工作地点增加北京",cities:["上海","北京"]};
+const day4=merge(day3,{...data,base:4,verified:[diff],closed:[ids[1]]},"2027-01-02 09:00");
+assert.deepEqual(day4.runs[0].changes,[a.id]);
+const day5=merge(day4,{...data,base:5,verified:[diff,ids[1]]},"2027-01-03 09:00");
+assert.deepEqual(day5.runs[0].changes,[ids[1]]);
+assert.equal(available(day5.items[0],"2027-01-04 16:00"),false);
+assert.equal(available({...day5.items[0],deadline:"2027-01-03"},"2027-01-04 00:00"),false);
+for(const overrides of [{deadline:"2026-01-01"},{cohort:2026},{url:"javascript:alert(1)"},{degree:"仅博士"},{work:"仅负责BSW配置"},{proof:"职位已下架"}]){
+ assert.throws(()=>merge(empty,{...data,verified:[{...a,...overrides}]},"2026-12-30 09:00"));
+}
+assert.throws(()=>merge(first,data));
+assert.throws(()=>merge(empty,{...data,verified:[a,alt]}));
+console.log("PASS: initial, same-day retry, quiet day, link deduplication, outage, edit, reopening, expiration, cohort, degree, closed, BSW, URL and stale revision checks.");

@@ -1,0 +1,11 @@
+# Only the project and its standalone webpage belong in this repository.
+/*
+!/.gitignore
+!/README.md
+!/电驱职讯.html
+!/motor-radar/
+*.doc
+*.docx
+*.pdf
+*.pfx
+*.key
